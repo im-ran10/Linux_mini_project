@@ -1,0 +1,76 @@
+============================================================
+  Monitoring Session Started: 2026-05-03 09:00:00
+============================================================
+
+# This file is automatically populated by the monitoring system.
+# It is appended to during each monitoring session.
+# A new session header is written each time ./log_monitor is started.
+
+============================================================
+  Monitoring Session Started: 2026-05-03 15:47:28
+============================================================
+[2026-05-03 15:49:29] [WARNING]
+WARNING: High CPU usage
+
+[2026-05-03 15:50:24] [FAILED]
+ERROR: Database connection failed
+
+[2026-05-03 15:50:42] [CRITICAL]
+CRITICAL: Unauthorized access detected
+
+[2026-05-03 15:51:17] [ERROR]
+ERROR: Service failure #1
+
+[2026-05-03 15:51:20] [ERROR]
+ERROR: Service failure #2
+
+[2026-05-03 15:51:23] [ERROR]
+ERROR: Service failure #3
+
+[2026-05-03 15:51:26] [ERROR]
+ERROR: Service failure #4
+
+[2026-05-03 15:51:29] [ERROR]
+ERROR: Service failure #5
+
+[2026-05-03 15:51:29] [CRITICAL]
+[CRITICAL SYSTEM ALERT] 5 ERROR events detected within 30 seconds!
+
+============================================================
+  Monitoring Session Ended: 2026-05-03 15:51:52
+  Total Alerts: 9 | Warnings: 1 | Errors: 5 | Criticals: 2
+============================================================
+
+
+==============================================
+  Session Started: 2026-05-03 16:03:30
+==============================================
+[2026-05-03 16:03:43] [WARNING]
+WARNING: High CPU usage
+
+[2026-05-03 16:03:48] [CRITICAL]
+CRITICAL: Unauthorized access detected
+
+[2026-05-03 16:03:52] [ERROR]
+ERROR: Service failure #1
+
+[2026-05-03 16:03:55] [ERROR]
+ERROR: Service failure #2
+
+[2026-05-03 16:03:58] [ERROR]
+ERROR: Service failure #3
+
+[2026-05-03 16:04:01] [ERROR]
+ERROR: Service failure #4
+
+[2026-05-03 16:04:04] [ERROR]
+ERROR: Service failure #5
+
+[2026-05-03 16:04:04] [CRITICAL]
+[CRITICAL SYSTEM ALERT] 5 ERROR events detected within 30 seconds!
+
+==============================================
+  Session Ended: 2026-05-03 16:04:10
+  Alerts: 8 | Warnings: 1 | Errors: 5 | Criticals: 2
+==============================================
+

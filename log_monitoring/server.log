@@ -1,0 +1,46 @@
+# Sample server.log – Real-Time Log Monitoring Framework
+# ========================================================
+# This file serves as a demonstration log for the monitoring system.
+# The monitor starts reading from the END of this file, so only lines
+# appended AFTER startup will trigger alerts.
+#
+# To test the system, open a second terminal and run commands like:
+#   echo "ERROR: Database connection failed" >> server.log
+#   echo "WARNING: High CPU usage detected"  >> server.log
+#   echo "CRITICAL: Disk full on /dev/sda1"  >> server.log
+# ========================================================
+
+[2026-05-03 08:00:00] INFO: System boot complete
+[2026-05-03 08:00:05] INFO: Web server started on port 8080
+[2026-05-03 08:00:10] INFO: Database connection pool initialized (size=10)
+[2026-05-03 08:00:15] INFO: Configuration loaded from /etc/app/config.yml
+[2026-05-03 08:01:00] INFO: Health check passed
+[2026-05-03 08:05:00] INFO: 50 requests processed
+[2026-05-03 08:10:00] WARNING: Response time exceeding 500ms threshold
+[2026-05-03 08:10:30] INFO: Cache hit ratio: 78%
+[2026-05-03 08:15:00] WARNING: Memory usage at 72%
+[2026-05-03 08:20:00] ERROR: Database query timeout on users table
+[2026-05-03 08:20:05] INFO: Retrying database connection...
+[2026-05-03 08:20:10] INFO: Database reconnected successfully
+[2026-05-03 08:25:00] INFO: Scheduled backup started
+[2026-05-03 08:30:00] ERROR: Backup FAILED - insufficient disk space
+[2026-05-03 08:30:05] WARNING: Disk usage at 91% on /dev/sda1
+[2026-05-03 08:35:00] CRITICAL: Unauthorized access attempt from 192.168.1.200
+[2026-05-03 08:40:00] INFO: Security alert sent to admin@company.com
+[2026-05-03 08:45:00] INFO: System running normally
+[2026-05-03 09:00:00] INFO: 1000 requests processed since startup
+WARNING: High CPU usage
+ERROR: Database connection failed
+CRITICAL: Unauthorized access detected
+ERROR: Service failure #1
+ERROR: Service failure #2
+ERROR: Service failure #3
+ERROR: Service failure #4
+ERROR: Service failure #5
+WARNING: High CPU usage
+CRITICAL: Unauthorized access detected
+ERROR: Service failure #1
+ERROR: Service failure #2
+ERROR: Service failure #3
+ERROR: Service failure #4
+ERROR: Service failure #5
